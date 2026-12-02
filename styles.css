@@ -28,3 +28,5 @@ footer.site { border-top:1px solid var(--line); padding:16px 20px; color:var(--m
   main { max-width:none; padding:0; }
   body { font-size:12px; }
 }
+.lede { font-size:20px; color:var(--muted); margin:0 0 16px; line-height:1.4; }
+.faq h3 { font-size:18px; margin:20px 0 4px; }
